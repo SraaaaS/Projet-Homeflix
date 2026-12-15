@@ -1,6 +1,6 @@
-## 🎬 Homeflix — Application de recommandation de films
+# 🎬 Homeflix — Application de recommandation de films
 
-### Présentation du projet
+# Présentation du projet
 
 Homeflix est une application de recommandation de films conçue pour explorer l'utilisation des techniques d'analyse de données et d'apprentissage automatique dans la personnalisation de contenus.
 
@@ -21,7 +21,7 @@ L'objectif était de concevoir une application complète combinant collecte de d
 - [Auteurs](#Auteurs)
 
 
-### 🔍 Approche et logique de recommandation
+# 🔍 Approche et logique de recommandation
 
 L'application repose sur le **filtrage collaboratif (Collaborative Filtering)**, une méthode de recommandation qui exploite les préférences et les habitudes d'évaluation de plusieurs utilisateurs pour identifier des contenus susceptibles de correspondre à leurs goûts.
 
@@ -35,7 +35,7 @@ Le moteur de recommandation suit plusieurs étapes :
 
 Cette approche permet de suggérer des films à partir des tendances et des similitudes observées dans les comportements collectifs, sans dépendre exclusivement des caractéristiques descriptives des films.
 
-### 🏗️ Architecture et technologies
+# 🏗️ Architecture et technologies
 
 Homeflix repose sur une architecture applicative modulaire organisée autour de trois composants principaux :
 
@@ -74,7 +74,7 @@ Le tableau de bord propose notamment des statistiques sur les films, la distribu
 
 Cette architecture permet de séparer les responsabilités applicatives et de faciliter le déploiement ainsi que la reproductibilité de l'environnement d'exécution.
 
-### 🛠️ Environnement technique
+# 🛠️ Environnement technique
 
 | Domaine | Technologies |
 |---|---|
@@ -89,7 +89,7 @@ Cette architecture permet de séparer les responsabilités applicatives et de fa
 | Conteneurisation | Docker, Docker Compose |
 | Journalisation | Loguru |
 
-### 🎯 Compétences développées
+# 🎯 Compétences développées
 
 Ce projet m'a permis de mettre en pratique différentes compétences liées à la conception et au développement d'une application orientée données :
 
