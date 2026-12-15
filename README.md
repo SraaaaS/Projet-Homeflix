@@ -101,7 +101,7 @@ Ce projet m'a permis de mettre en pratique différentes compétences liées à l
 - Développer des tableaux de bord interactifs pour l'exploration et la visualisation des données.
 - Conteneuriser et orchestrer plusieurs services applicatifs avec Docker Compose.
 
-########**Axes principaux :** Data Engineering · Gestion de bases de données · Machine Learning · Développement Backend · Visualisation des données · Architecture applicative
+######## **Axes principaux :** Data Engineering · Gestion de bases de données · Machine Learning · Développement Backend · Visualisation des données · Architecture applicative
 ---
  
 ## Structure du Projet
