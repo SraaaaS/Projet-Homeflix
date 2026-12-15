@@ -1,6 +1,6 @@
 # 🎬 Homeflix — Application de recommandation de films
 
-# Présentation du projet
+## Présentation du projet
 
 Homeflix est une application de recommandation de films conçue pour explorer l'utilisation des techniques d'analyse de données et d'apprentissage automatique dans la personnalisation de contenus.
 
@@ -8,7 +8,7 @@ Le projet est né de l'idée de développer une plateforme simplifiée de stream
 
 L'objectif était de concevoir une application complète combinant collecte de données, gestion de bases de données, apprentissage automatique, développement d'API et visualisation interactive, au sein d'une architecture modulaire et conteneurisée.
 
-# Sommaire
+## Sommaire
 - [Approche et logique de recommandation](###Approche-et-logique-de-recommandation)
 - [Architecture et technologies](###Architecture-et-technologies)
 - [Environnement technique](###Environnement-technique)
@@ -21,7 +21,7 @@ L'objectif était de concevoir une application complète combinant collecte de d
 - [Auteurs](#Auteurs)
 
 
-# 🔍 Approche et logique de recommandation
+## 🔍 Approche et logique de recommandation
 
 L'application repose sur le **filtrage collaboratif (Collaborative Filtering)**, une méthode de recommandation qui exploite les préférences et les habitudes d'évaluation de plusieurs utilisateurs pour identifier des contenus susceptibles de correspondre à leurs goûts.
 
@@ -35,7 +35,7 @@ Le moteur de recommandation suit plusieurs étapes :
 
 Cette approche permet de suggérer des films à partir des tendances et des similitudes observées dans les comportements collectifs, sans dépendre exclusivement des caractéristiques descriptives des films.
 
-# 🏗️ Architecture et technologies
+## 🏗️ Architecture et technologies
 
 Homeflix repose sur une architecture applicative modulaire organisée autour de trois composants principaux :
 
@@ -89,7 +89,7 @@ Cette architecture permet de séparer les responsabilités applicatives et de fa
 | Conteneurisation | Docker, Docker Compose |
 | Journalisation | Loguru |
 
-# 🎯 Compétences développées
+## 🎯 Compétences développées
 
 Ce projet m'a permis de mettre en pratique différentes compétences liées à la conception et au développement d'une application orientée données :
 
@@ -104,7 +104,7 @@ Ce projet m'a permis de mettre en pratique différentes compétences liées à l
 **Axes principaux :** Data Engineering · Gestion de bases de données · Machine Learning · Développement Backend · Visualisation des données · Architecture applicative
 ---
  
-# Structure du Projet
+## Structure du Projet
 ```
 ├── backend
 |   ├── __init__.py
@@ -130,7 +130,7 @@ Ce projet m'a permis de mettre en pratique différentes compétences liées à l
 ```
 ---
 
-# Lancer le Projet
+## Lancer le Projet
 
 
 ## Installation
@@ -218,7 +218,7 @@ Outre la page d'acceuil, la barre latérale permet de choisir parmi plusieurs se
     Cette partie fournit le détail de l'ensemble des consignes, exigences et attendus requis par l'enseignant pour ce projet de fin d'année de Master.
 
 ---
-# 👩‍💼Auteurs👨‍💼
+## 👩‍💼Auteurs👨‍💼
 
 Sraaaas :  
 https://github.com/SraaaaS
